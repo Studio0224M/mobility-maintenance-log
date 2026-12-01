@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜整備簿（MobilityMaintenanceLog）</title>
+<link rel="alternate" hreflang="en" href="en.html">
+<style>
+  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#5f6368; --line:#e0e0e0; --link:#1a5fb4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#121212; --fg:#e8e8e8; --muted:#a0a0a0; --line:#333; --link:#8ab4f8; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family:-apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+         line-height:1.8; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:36px 0 8px; padding-top:12px; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; margin:20px 0 4px; }
+  p, li { font-size:0.95rem; }
+  ul { padding-left:1.3em; }
+  a { color:var(--link); }
+  .meta { color:var(--muted); font-size:0.85rem; }
+  .lang { float:right; font-size:0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<a class="lang" href="en.html">English</a>
+<h1>プライバシーポリシー</h1>
+<p class="meta">整備簿（MobilityMaintenanceLog）<br>制定日：2026年4月7日　最終改定日：2026年12月1日</p>
+
+<p>このプライバシーポリシー（以下「本ポリシー」）は、Suzuran（以下「当方」）が提供するアプリ「整備簿」（Android版の名称は「MobilityMaintenanceLog」。以下「本アプリ」）で、利用者の情報をどのように取得し、利用し、管理するかを定めるものです。</p>
+
+<h2>1. 取得する情報と利用目的</h2>
+
+<h3>（1）アカウント情報</h3>
+<ul>
+  <li>取得する情報：Google・Appleでのログイン時のメールアドレス、ユーザーID、アカウントの作成日と最終利用日。Appleでのログインでメールアドレスを非公開にした場合は、Appleが発行する転送用のアドレスになります。</li>
+  <li>利用目的：ログイン、機種変更や複数の端末でのデータの同期、お試し期間の判定、長期間ご利用のないアカウントへのお知らせ（第5項）のため。</li>
+</ul>
+
+<h3>（2）ニックネームとグループ</h3>
+<ul>
+  <li>取得する情報：利用者が設定したニックネーム、参加しているグループ。</li>
+  <li>利用目的：車両をグループで共有する機能のため。共有した車両の情報・整備記録・写真、ニックネーム、整備記録の記入者、「閲覧中」「編集中」の表示は、そのグループのメンバーが見ることができます。</li>
+</ul>
+
+<h3>（3）本アプリに入力・保存する情報</h3>
+<ul>
+  <li>取得する情報：車両の情報、整備記録、在庫パーツ、写真、アプリの設定（期限の通知の目安、地域・単位など）、操作履歴。</li>
+  <li>利用目的：整備記録の作成・保存・閲覧など、本アプリの機能を提供するため。これらはGoogleのクラウドサービス（Firebase）に保存されます。</li>
+  <li>写真は保存の前に向きを補正し、撮影場所などの位置情報（メタデータ）を取り除きます。</li>
+</ul>
+
+<h3>（4）AIによる解析</h3>
+<p>整備記録の写真・音声の解析、車検証・銘板の読み取り、在庫パーツの解析、過去の記録の読み込みを利用者が行ったときに、その写真・文章・音声から変換した文章を、GoogleのAI（Gemini）に送信して解析します。写真は位置情報などのメタデータを取り除いてから送信します。</p>
+<ul>
+  <li><strong>アプリのAI（APIキーを入力していない場合）</strong>：当方のサーバーを経由して、Google Cloud（Vertex AI）で解析します。当方は解析の結果を利用者の端末に返すだけで、送信された写真や文章を保存しません（解析の結果を記録として保存するのは、利用者が保存したときだけです）。利用回数の上限を管理するため、月ごと・日ごとの利用回数を記録します。Google Cloudは、送信されたデータをAIモデルの学習に使用しないとしています（<a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Cloudのデータガバナンス</a>）。</li>
+  <li><strong>ご自身のGemini APIキーを入力した場合</strong>：端末から直接、そのキーでGoogleのGemini APIに送信します。送信したデータの扱いには、そのキーに適用されるGoogleの規約が適用されます（無料枠では、Googleがサービスの改善のために利用する場合があります。<a href="https://ai.google.dev/gemini-api/terms">Gemini APIの利用規約</a>）。APIキーは暗号化して保存します。</li>
+</ul>
+
+<h3>（5）音声入力</h3>
+<ul>
+  <li>音声入力を使うと、端末の音声認識機能（AndroidはGoogle、iPhoneはApple）で音声を文字に変換します。音声の処理には、各社の規約が適用されます。当方は音声そのものを保存しません。変換した文章はAIによる解析（第1項（4））に使う場合があります。</li>
+</ul>
+
+<h3>（6）定期購入</h3>
+<ul>
+  <li>取得する情報：Google Play・App Storeでの定期購入の購入記録（購入の識別番号、商品、有効期限、更新・解約の状態）。</li>
+  <li>利用目的：有料版の有効・無効の確認のため。クレジットカードなどの支払い情報は、当方は受け取りません。</li>
+</ul>
+
+<h3>（7）自動的に取得される情報</h3>
+<ul>
+  <li><strong>Firebase Crashlytics</strong>：アプリの不具合を直すため、クラッシュやエラーの記録（端末の機種、OSのバージョン、発生した箇所など）を送信します。ユーザーID・メールアドレス・記録の内容は含めません。</li>
+  <li><strong>Firebase App Check</strong>：本物の本アプリからの利用であることを確かめるため、Google Play Integrity（Android）・App Attest（iPhone）による端末の確認を行います。</li>
+  <li><strong>Google AdMob（無料版の広告）</strong>：広告の配信のため、広告ID、IPアドレスから推定するおおよその地域などが、Googleにより取得されます。Androidでは、端末の広告の設定に従って、利用者の興味に合わせた広告が表示される場合があります。iPhone版では、他社のアプリやWebサイトをまたいだ追跡（トラッキング）は行いません。</li>
+</ul>
+
+<h3>（8）端末内にだけ保存する情報</h3>
+<ul>
+  <li>通知の設定と予約、画面の表示に関する設定などは、端末内にだけ保存します。</li>
+</ul>
+
+<h2>2. 端末の権限</h2>
+<ul>
+  <li><strong>カメラ・写真</strong>：整備記録などへの写真の追加と、AIによる読み取りのため。</li>
+  <li><strong>マイク・音声認識</strong>：音声入力のため。</li>
+  <li><strong>通知</strong>：整備の予定や車検・保険などの期限を、端末内でお知らせするため。</li>
+</ul>
+<p>いずれも、その機能を初めて使うときに許可を求めます。許可しなくても、その機能以外は使えます。</p>
+
+<h2>3. 第三者への提供</h2>
+<p>当方は、利用者の情報を販売しません。次の場合を除き、利用者の同意なく第三者に提供しません。</p>
+<ul>
+  <li>法令に基づく場合。</li>
+  <li>人の生命、身体または財産の保護のために必要な場合。</li>
+  <li>本アプリの運営に必要な範囲で、次のサービス提供者が情報を処理する場合：Google（Firebase、Google Cloud、Gemini、AdMob、Google Play）、Apple（Appleでのサインイン、App Store）。</li>
+  <li>利用者がグループで共有した情報を、そのグループのメンバーが見る場合（第1項（2））。</li>
+</ul>
+
+<h2>4. 安全管理</h2>
+<p>通信は暗号化（HTTPS）し、データはFirebaseのセキュリティルールで、本人と共有したグループのメンバーだけが読み書きできるようにしています。情報の漏えい、紛失、不正アクセスを防ぐため、適切な安全管理に努めます。</p>
+
+<h2>5. データの保存期間と削除</h2>
+<ul>
+  <li><strong>アプリからの削除</strong>：アカウント画面の「アカウントを削除」から、いつでもアカウントとデータを削除できます。車両・整備記録・在庫パーツ・写真・設定・購入記録・AIの利用回数の記録などを削除し、元に戻すことはできません。ただし、ほかのメンバーが使っている共有の車両は、そのメンバーのために残ります。また、ほかの人の車両に書いた整備記録と写真は、その車両に残ります。定期購入は自動では解約されないため、Google Play・App Storeで解約してください。</li>
+  <li><strong>長期間ご利用のない場合</strong>：最後のご利用から365日が経過したアカウントには、メールでお知らせしたうえで、400日を過ぎたアカウントとデータを削除することがあります。有料版をご利用中の場合は削除しません。</li>
+  <li><strong>お問い合わせによる削除</strong>：下記のお問い合わせ先から、アカウントとデータの削除を依頼することもできます。</li>
+  <li>本アプリで作成したバックアップのファイルは利用者の端末などに保存されるため、利用者ご自身で管理してください。</li>
+</ul>
+
+<h2>6. 本ポリシーの変更</h2>
+<p>法令の変更や本アプリの更新に伴い、本ポリシーを変更することがあります。変更後の本ポリシーは、このページに掲載した時点で効力を生じます。重要な変更は、本アプリ内などでお知らせします。</p>
+
+<h2>7. お問い合わせ</h2>
+<p>本ポリシーに関するお問い合わせは、次のメールアドレスまでお願いします。<br>
+<a href="mailto:studio0224m@gmail.com">studio0224m@gmail.com</a></p>
+</main>
+</body>
+</html>
